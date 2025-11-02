@@ -1,0 +1,31 @@
+name: testapp
+description: A Flutter app that suggests nearby places based on mood and time
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_dotenv: ^6.0.0
+  flutter_map: ^8.2.2      # أحدث نسخة مستقرة
+  geolocator: ^14.0.2       # أحدث نسخة متوافقة مع Flutter 3+
+  
+  http: ^1.1.1              # أحدث نسخة بسيطة وثابتة
+  
+  latlong2: ^0.9.1
+  url_launcher: ^6.3.1      # أحدث نسخة مستقرة
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0     # أحدث نسخة Lints
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/icon.JPG
